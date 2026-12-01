@@ -1,3 +1,4 @@
 streamlit==1.38.0
+streamlit-extras
 matplotlib==3.9.2
 tensorflow_cpu==2.19.0
